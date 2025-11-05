@@ -3,6 +3,12 @@
   margin: 0 auto;
   padding: 2rem;
   text-align: center;
+
+  --color_1: #2e4156;
+  --color_2: #AAB7B7;
+  --color_3: #C0C8CA;
+  --color_4: #DAD8DD;
+  
 }
 
 .logo {
